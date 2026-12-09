@@ -1,0 +1,15 @@
+{
+    "name": "Universo de las Emociones",
+    "short_name": "Universo",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#17113D",
+    "theme_color": "#17113D",
+    "icons": [
+        {
+            "src": "personajes/icono-app.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

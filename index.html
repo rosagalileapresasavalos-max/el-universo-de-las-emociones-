@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/png" href="personajes/icono-app.png">
+    <link rel="apple-touch-icon" href="personajes/icono-app.png">
+    <link rel="manifest" href="manifest.json">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <meta content="#080b20" name="theme-color"/>
+    <title>Universo de las Emociones</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="stars"></div>
+    <header class="topbar">
+        <div class="brand">✦ UNIVERSO DE LAS EMOCIONES</div>
+        <div class="top-actions">
+            <button aria-label="Volver al inicio" class="small-btn home-nav" id="homeBtn" type="button">⌂ Inicio</button>
+            <button aria-label="Silenciar música" class="icon-btn" id="musicToggle" title="Música">♫</button>
+            <button class="small-btn" id="galleryBtn">Mis trofeos</button>
+        </div>
+    </header>
+    <main id="app">
+        <section class="screen active home" id="homeScreen">
+            <div class="home-art"></div>
+            <div class="home-content">
+                <p class="eyebrow">UN VIAJE POR TU MUNDO INTERIOR</p>
+                <h1>Universo de<br/><span>las Emociones</span></h1>
+                <p class="intro">Explora ocho mundos, descubre lo que sientes y aprende nuevas formas de comprender tus emociones.</p>
+                <button class="primary-btn" id="startBtn">Iniciar exploración <span>✦</span></button>
+                <p class="hint">Una aventura para conocerte mejor</p>
+            </div>
+        </section>
+        <section class="screen" id="mapScreen">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">MAPA ESTELAR</p>
+                    <h2>Elige tu próximo mundo</h2>
+                    <p class="muted">Completa un planeta para abrir el siguiente.</p>
+                </div>
+                <div class="progress-wrap">
+                    <span id="progressText">0 de 8 mundos</span>
+                    <div class="progress"><i id="progressBar"></i></div>
+                </div>
+            </div>
+            <div class="planet-map" id="planetMap"></div>
+        </section>
+        <section class="screen" id="worldScreen">
+            <button class="back-btn" data-screen="mapScreen">← Mapa galáctico</button>
+            <div id="worldContent"></div>
+        </section>
+        <section class="screen" id="challengeScreen">
+            <button class="back-btn" id="challengeBack">← Volver al planeta</button>
+            <div id="challengeContent"></div>
+        </section>
+        <section class="screen" id="completeScreen"><div id="completeContent"></div></section>
+        <section class="screen" id="galleryScreen">
+            <button class="back-btn" data-screen="mapScreen">← Volver al mapa</button>
+            <p class="eyebrow">COLECCIÓN</p>
+            <h2>Galería de trofeos</h2>
+            <p class="muted">Cada trofeo representa un mundo que has completado.</p>
+            <div class="trophy-gallery" id="trophyGallery"></div>
+        </section>
+    </main>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="sound-panel" id="soundPanel">
+        <label for="volumeRange">Volumen</label>
+        <input id="volumeRange" max="100" min="0" type="range" value="45"/>
+        <span id="volumeValue">45%</span>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
